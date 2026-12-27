@@ -2132,9 +2132,10 @@ ignite-i18n@^1.0.0:
   version "1.0.0"
   resolved "https://registry.yarnpkg.com/ignite-i18n/-/ignite-i18n-1.0.0.tgz#4e7f5ecebf00ceeac0b52a1a2fb5227b5ecb3faa"
 
-ignite-ir-boilerplate@^2.0.0-rc.6:
-  version "2.0.0-rc.6"
-  resolved "https://registry.yarnpkg.com/ignite-ir-boilerplate/-/ignite-ir-boilerplate-2.0.0-rc.6.tgz#29525d6685c6bd0395d8cc97841404f36b3555d8"
+ignite-ir-boilerplate@^2.3.3:
+  version "2.3.3"
+  resolved "https://registry.yarnpkg.com/ignite-ir-boilerplate/-/ignite-ir-boilerplate-2.3.3.tgz#1d3d5045e5bfe27734d0b38b8ef6ee0296de4626"
+  integrity sha512-CLcHUNSNwA+p7GqrXZ4R4vBFQ72A+AFKfv8KeeKcJJHOmUmUnCMlSufc6T9btRE6JBm0tE8j+qMhLWwNrr8KsQ==
   dependencies:
     ramda "^0.23.0"
 
